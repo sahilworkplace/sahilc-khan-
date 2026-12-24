@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRONVEIL — Mobile Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0A0A0B',
+        'bone': '#F4F1EA',
+        'ember': '#FF5A1F',
+        'steel': '#7A7F87',
+        'lime': '#D4FF3A',
+        'surface': '#0A0A0B',
+        'on-surface': '#F4F1EA',
+        'surface-container-low': '#121214',
+        'surface-container': '#18181B',
+        'surface-container-high': '#222226',
+        'on-surface-variant': '#A8ADB5',
+        'primary': '#FF5A1F',
+        'on-primary': '#0A0A0B',
+        'secondary': '#D4FF3A',
+        'on-secondary': '#0A0A0B',
+        'outline': '#7A7F87',
+        'outline-variant': '#2C2C32',
+        'error': '#FF5449',
+        'on-error': '#0A0A0B',
+        'success': '#C8F32C',
+        'on-success': '#0A0A0B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'editorial': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['120px', { lineHeight: '112px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['48px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'editorial-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'editorial-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'editorial-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '300ms',
+        'surface-enter': '900ms',
+        'surface-exit': '400ms',
+        'stagger-step': '60ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'stagger-step': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'stagger-step': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .teal-orange-grade { filter: contrast(1.08) saturate(1.06); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden pb-20">
+
+  <!-- Announcement Bar -->
+  <div class="bg-surface-container-low border-b border-outline-variant py-gutter-xs px-gutter-sm text-center">
+    <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Free shipping over $75 • Lab-tested</span>
+  </div>
+
+  <!-- Mobile Top Header -->
+  <header class="sticky top-0 z-30 bg-surface/90 backdrop-blur-md border-b border-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between">
+    <a href="#hero" class="flex items-center gap-gutter-sm">
+      <span class="inline-flex w-7 h-7 items-center justify-center rounded-sm bg-primary text-on-primary font-display text-title-md">IV</span>
+      <span class="font-display text-headline-md uppercase tracking-wider text-on-surface">IRONVEIL</span>
+    </a>
+    <div class="flex items-center gap-gutter-xs">
+      <button id="menu-open-btn" type="button" aria-label="Open menu" class="w-10 h-10 rounded border border-outline-variant bg-surface-container flex items-center justify-center text-on-surface">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="min-h-[884px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 6.1 MOBILE HERO -->
+    <section id="hero" class="relative min-h-[580px] flex items-end overflow-hidden bg-surface border-b border-outline-variant">
+      <img src="images/image_1.png" alt="Matte black IRONVEIL shaker bottle with powder cloud" class="absolute inset-0 w-full h-full object-cover teal-orange-grade opacity-80">
+      <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-transparent"></div>
+      <div class="absolute top-0 inset-x-0 h-4 bg-obsidian" aria-hidden="true"></div>
+
+      <div class="relative z-10 w-full px-gutter-md py-gutter-xl flex flex-col gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-secondary">Lot #IV-2026 • Lab Verified</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile uppercase text-on-surface text-balance">
+          FORGED FOR THE <span class="font-editorial italic lowercase text-primary font-normal">heavy</span> SETS.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Lab-tested supplements with every dose shown. Nothing hidden.
+        </p>
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <a href="#shop" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider">
+            <span data-design-text-token="label-lg">Shop the Stack</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.3 MANIFESTO -->
+    <section class="bg-surface py-gutter-xl px-gutter-md border-b border-outline-variant">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase tracking-widest text-primary">Chapter 01: Manifesto</span>
+        <p data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile uppercase text-on-surface">
+          Nobody sees the 5 a.m. alarm. Nobody sees the 400th rep. <span class="font-editorial italic lowercase text-primary font-normal">We build the fuel for both.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 6.4 SIGNATURE PRODUCT -->
+    <section class="bg-surface-container-low py-gutter-xl px-gutter-md border-b border-outline-variant">
+      <div class="flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm uppercase tracking-widest text-primary">Signature Formula</span>
+        <h2 data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile uppercase text-on-surface">Whey Isolate 01</h2>
+        <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <img src="images/image_2.png" alt="IRONVEIL Whey Isolate 01" class="w-full h-64 object-cover rounded teal-orange-grade">
+          <div class="grid grid-cols-3 gap-gutter-sm text-center py-gutter-sm border-y border-outline-variant">
+            <div><span class="font-display text-headline-md text-on-surface tabular-nums block">25g</span><span class="font-label text-label-sm text-on-surface-variant">Protein</span></div>
+            <div><span class="font-display text-headline-md text-on-surface tabular-nums block">5.5g</span><span class="font-label text-label-sm text-on-surface-variant">BCAAs</span></div>
+            <div><span class="font-display text-headline-md text-secondary tabular-nums block">0</span><span class="font-label text-label-sm text-on-surface-variant">Blends</span></div>
+          </div>
+          <button type="button" onclick="addMobileCart(&#39;Whey Isolate 01&#39;, 54.00, &#39;../../images/product_whey_obsidian.jpg&#39;)" class="w-full py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider">Add to Cart — $54.00</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.5 MOBILE SHOP GRID -->
+    <section id="shop" class="bg-surface py-gutter-xl px-gutter-md border-b border-outline-variant">
+      <div class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile uppercase text-on-surface">Pick your fuel.</h2>
+        <div class="flex overflow-x-auto gap-gutter-sm pb-gutter-xs">
+          <button type="button" onclick="filterMobile(&#39;All&#39;, this)" class="m-filter shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">All</button>
+          <button type="button" onclick="filterMobile(&#39;Protein&#39;, this)" class="m-filter shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Protein</button>
+          <button type="button" onclick="filterMobile(&#39;Creatine&#39;, this)" class="m-filter shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Creatine</button>
+          <button type="button" onclick="filterMobile(&#39;Pre-Workout&#39;, this)" class="m-filter shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase">Pre-Workout</button>
+        </div>
+        <div id="mobile-shop-list" class="flex flex-col gap-gutter-md"></div>
+      </div>
+    </section>
+
+    <!-- 6.7 BATCH CHECK -->
+    <section class="bg-surface-container-low py-gutter-xl px-gutter-md border-b border-outline-variant">
+      <div class="flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm uppercase tracking-widest text-primary">Lab Verification</span>
+        <h2 data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile uppercase text-on-surface">Check the batch.</h2>
+        <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="font-title text-body-md text-on-surface tabular-nums">Lot #IV-2026-084 — Pass</span>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-secondary font-label text-label-sm">Potency: 101.2%</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-secondary font-label text-label-sm">Heavy Metals: Pass</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.17 MOBILE FOOTER -->
+    <footer class="bg-surface py-gutter-xl px-gutter-md flex flex-col gap-gutter-md">
+      <div class="font-display text-display-lg-mobile uppercase text-on-surface text-center">IRONVEIL</div>
+      <p class="font-body text-label-sm text-on-surface-variant text-center">
+        These statements have not been evaluated by a health authority. Products are not intended to diagnose, treat, cure, or prevent any disease.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- MOBILE BOTTOM BAR (Shop, Search, Cart, Account) -->
+  <nav aria-label="Mobile bottom navigation" class="fixed bottom-0 inset-x-0 z-40 bg-surface-container/95 backdrop-blur-md border-t border-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs text-center">
+    <a href="#shop" class="flex flex-col items-center gap-gutter-xs text-primary">
+      <span class="material-symbols-outlined text-title-md">storefront</span>
+      <span class="font-label text-label-sm">Shop</span>
+    </a>
+    <button type="button" onclick="document.getElementById(&#39;mobile-search&#39;).hidden = false" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-title-md">search</span>
+      <span class="font-label text-label-sm">Search</span>
+    </button>
+    <button type="button" onclick="document.getElementById(&#39;mobile-cart&#39;).hidden = false" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+      <span id="m-cart-label" class="font-label text-label-sm tabular-nums">Cart (0)</span>
+    </button>
+    <a href="../ironveil-batch/IronveilBatch.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-title-md">verified_user</span>
+      <span class="font-label text-label-sm">Batch</span>
+    </a>
+  </nav>
+
+  <!-- STAGGERED FULL-SCREEN MOBILE MENU -->
+  <div id="mobile-menu" hidden class="fixed inset-0 z-50 bg-surface p-gutter-lg flex flex-col justify-between">
+    <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+      <span class="font-display text-headline-md uppercase text-on-surface">IRONVEIL</span>
+      <button id="menu-close-btn" type="button" aria-label="Close menu" class="w-10 h-10 rounded border border-outline-variant flex items-center justify-center text-on-surface">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-gutter-lg">
+      <a href="#shop" onclick="document.getElementById(&#39;mobile-menu&#39;).hidden=true" class="font-display text-display-lg-mobile uppercase text-on-surface">Shop All</a>
+      <a href="../ironveil-product/IronveilProduct.html" class="font-display text-display-lg-mobile uppercase text-on-surface">Whey Isolate 01</a>
+      <a href="../ironveil-batch/IronveilBatch.html" class="font-display text-display-lg-mobile uppercase text-primary">Batch Portal</a>
+    </nav>
+    <span class="font-label text-label-sm text-on-surface-variant">Forged for the heavy sets.</span>
+  </div>
+
+  <!-- MOBILE CART DRAWER -->
+  <aside id="mobile-cart" hidden class="fixed inset-0 z-50 bg-surface-container p-gutter-lg flex flex-col justify-between">
+    <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+      <h2 class="font-headline text-headline-md uppercase text-on-surface">Your Stack</h2>
+      <button type="button" onclick="document.getElementById(&#39;mobile-cart&#39;).hidden=true" class="w-10 h-10 rounded border border-outline-variant flex items-center justify-center text-on-surface">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div id="m-cart-items" class="flex-1 py-gutter-md flex flex-col gap-gutter-sm overflow-y-auto">
+      <p class="font-body text-body-md text-on-surface-variant">Your stack is empty.</p>
+    </div>
+    <button type="button" onclick="alert(&#39;Mock Checkout ready&#39;)" class="w-full py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg uppercase">Checkout</button>
+  </aside>
+
+  <!-- MOBILE SEARCH -->
+  <div id="mobile-search" hidden class="fixed inset-0 z-50 bg-surface p-gutter-lg flex flex-col gap-gutter-md">
+    <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+      <span class="font-label text-label-lg uppercase text-on-surface">Search</span>
+      <button type="button" onclick="document.getElementById(&#39;mobile-search&#39;).hidden=true" class="text-on-surface"><span class="material-symbols-outlined">close</span></button>
+    </div>
+    <input type="text" placeholder="Search whey, creatine..." class="rounded bg-surface-container border border-outline-variant px-gutter-md py-gutter-sm text-on-surface">
+  </div>
+
+  <script data-stitch-original-script="be3926ed31ebe0af===../../images/product_whey_obsidian.jpg|||088495138169b769===../../images/product_creatine_tub.jpg|||7da84f338a9bcb37===../../images/product_preworkout_tub.jpg">
+    const M_ITEMS = [
+      { name: 'Whey Isolate 01', cat: 'Protein', price: 54.00, img: 'https://lh3.googleusercontent.com/aida/ALJJyrACDHTFrwIz19Ps_A9fq4efb7IPob4Jc1Tlq0NjPLQRUPPROxQ95ToM8LtlXwXCzu3Lb50FC0PEsb3g07nGf0fcw9uvFylB3sHEX6jZiGF_4u4y4xm3X2pJZSEY3HUV_QWVDJSYcB57FpwSI_KXBu6D1bklF5EZJr7NISWG0AidtWbDr_T0pILsFfRC9EcAZ5QXKDF8XtMxOgr9fuWpXzBD5hSEAhOVCldWjzhTSGk2KAtS_B8pN0vTSPDR-MwjbA' },
+      { name: 'Creatine Monohydrate', cat: 'Creatine', price: 32.00, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD-y1K5UvEkJ746HpAQh5LYe-0FYW_Cas7LaX-Cmo8Z3wUqhcQj4n_ZBv1T9s8hyc4-ozPEZhPdFWJ-_KXyqJIl51eLh0sdCn5jGEbG8lAMXK_cfKZu1K3NXFW0S7cPYMJ_h8DjVrHFdaR9JictGsmSr8f8GXtMTkts6jvk-bcWoeanwe0rKmwFOGQ02hPDRvGW3cNGxIKBXabV-eJDFpFonOb7tv5buEnSCDvy2wWfXxcmv6LVqiZceyfgEdUN' },
+      { name: 'Pre-Workout Ignition', cat: 'Pre-Workout', price: 46.00, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCKhK4sD5WJbNk3yFTGse-qHk8jqr01jejgd4YTSKqG5L_C5XAYUKE6uarXDJBMwToxT17_8ZS9RowA_HuZeMVJZUvmoiunMG34UyvbNgB7cz2drX58XABOMCyd0V4CyPIbpsaBO1z2ZUgettLYskPVVCkocFS6t7d2oFC0YukLUj6Lp-_2r1cvzq_LwFJrVaNW5u_Xr8bukV9W-6Hi8tWAChT0GKJZfXMJlt89BcQhEiGlKhZK4dKYWAaQylQnfWj4' }
+    ];
+    let mCart = [];
+
+    function filterMobile(cat, btn) {
+      document.querySelectorAll('.m-filter').forEach(b => {
+        b.className = 'm-filter shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase';
+      });
+      if (btn) btn.className = 'm-filter shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+      const list = cat === 'All' ? M_ITEMS : M_ITEMS.filter(i => i.cat === cat);
+      document.getElementById('mobile-shop-list').innerHTML = list.map(p => `
+        <article class="rounded-md bg-surface-container border border-outline-variant p-gutter-md flex items-center gap-gutter-md">
+          <img src="${p.img}" alt="${p.name}" class="w-20 h-24 object-cover rounded" />
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-primary">${p.cat}</span>
+            <h3 class="font-title text-body-md text-on-surface">${p.name}</h3>
+            <span class="font-label text-label-sm text-on-surface-variant tabular-nums">$${p.price.toFixed(2)}</span>
+          </div>
+          <button type="button" onclick="addMobileCart('${p.name}', ${p.price}, '${p.img}')" class="px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-sm uppercase">Add</button>
+        </article>
+      `).join('');
+    }
+
+    function addMobileCart(name, price, img) {
+      mCart.push({ name, price, img });
+      document.getElementById('m-cart-label').textContent = `Cart (${mCart.length})`;
+      document.getElementById('m-cart-items').innerHTML = mCart.map(i => `
+        <div class="flex items-center justify-between p-gutter-sm rounded bg-surface-container-low border border-outline-variant">
+          <span class="font-body text-body-md text-on-surface">${i.name}</span>
+          <span class="font-label text-label-sm text-primary tabular-nums">$${i.price.toFixed(2)}</span>
+        </div>
+      `).join('');
+      document.getElementById('mobile-cart').hidden = false;
+    }
+
+    document.getElementById('menu-open-btn').addEventListener('click', () => document.getElementById('mobile-menu').hidden = false);
+    document.getElementById('menu-close-btn').addEventListener('click', () => document.getElementById('mobile-menu').hidden = true);
+    filterMobile('All');
+  </script>
+
+
+</body></html>

@@ -1,0 +1,708 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whey Isolate 01 — IRONVEIL</title>
+  <meta name="description" content="25g grass-fed whey isolate, 5.5g BCAAs, zero proprietary blends. Inspect full nutrition facts and batch verification.">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0A0A0B',
+        'bone': '#F4F1EA',
+        'ember': '#FF5A1F',
+        'steel': '#7A7F87',
+        'lime': '#D4FF3A',
+        'surface': '#0A0A0B',
+        'on-surface': '#F4F1EA',
+        'surface-container-low': '#121214',
+        'surface-container': '#18181B',
+        'surface-container-high': '#222226',
+        'on-surface-variant': '#A8ADB5',
+        'primary': '#FF5A1F',
+        'on-primary': '#0A0A0B',
+        'secondary': '#D4FF3A',
+        'on-secondary': '#0A0A0B',
+        'outline': '#7A7F87',
+        'outline-variant': '#2C2C32',
+        'error': '#FF5449',
+        'on-error': '#0A0A0B',
+        'success': '#C8F32C',
+        'on-success': '#0A0A0B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'editorial': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['120px', { lineHeight: '112px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['48px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'editorial-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'editorial-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'editorial-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '300ms',
+        'surface-enter': '900ms',
+        'surface-exit': '400ms',
+        'stagger-step': '60ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'stagger-step': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'stagger-step': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "IRONVEIL Whey Isolate 01",
+    "brand": { "@type": "Brand", "name": "IRONVEIL" },
+    "description": "25g grass-fed whey isolate, 5.5g BCAAs, zero proprietary blends.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "54.00",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .film-grain {
+      background-image: radial-gradient(rgba(244, 241, 234, 0.08) 1px, transparent 0);
+      background-size: 3px 3px;
+      opacity: 0.05;
+      pointer-events: none;
+    }
+    .teal-orange-grade {
+      filter: contrast(1.08) saturate(1.06);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- Global Film Grain Overlay -->
+  <div class="fixed inset-0 z-40 film-grain" aria-hidden="true"></div>
+
+  <!-- Announcement Bar (Shell Parity) -->
+  <div class="relative z-30 bg-surface-container-low border-b border-outline-variant py-gutter-xs px-gutter-md text-center overflow-hidden">
+    <div class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant">
+      Free shipping over $75  •  Lab-tested every batch  •  Zero proprietary blends
+    </div>
+  </div>
+
+  <!-- Main Sticky / Frosted Navbar (Shell Parity) -->
+  <header id="main-navbar" class="sticky top-0 z-30 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../ironveil-home/IronveilHome.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary rounded">
+        <span class="inline-flex w-7 h-7 items-center justify-center rounded-sm bg-primary text-on-primary font-display text-title-md">IV</span>
+        <span class="font-display text-headline-md uppercase tracking-wider text-on-surface">IRONVEIL</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../ironveil-home/IronveilHome.html#shop" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-primary transition-colors">Shop</a>
+        <a href="../ironveil-home/IronveilHome.html#formula" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Science</a>
+        <a href="../ironveil-home/IronveilHome.html#results" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Results</a>
+        <a href="../ironveil-home/IronveilHome.html#athletes" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Athletes</a>
+        <a href="../ironveil-home/IronveilHome.html#journal" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Journal</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="sound-toggle-btn" type="button" aria-label="Toggle cinematic sound" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors">
+          <span id="sound-icon" class="material-symbols-outlined text-title-md">volume_off</span>
+        </button>
+
+        <button id="search-open-btn" type="button" aria-label="Search supplements (Ctrl+K)" class="inline-flex items-center gap-gutter-xs px-gutter-md h-10 rounded border border-outline-variant bg-surface-container text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          <span class="hidden sm:inline font-label text-label-sm uppercase tracking-wider">Search</span>
+        </button>
+
+        <button id="cart-open-btn" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center gap-gutter-xs px-gutter-md h-10 rounded bg-primary text-on-primary font-label uppercase tracking-wider transition-transform duration-state-change hover:scale-[1.02]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg tabular-nums" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- BREADCRUMB & PRODUCT HERO -->
+    <section class="bg-surface py-gutter-xl px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-lg">
+        <!-- Breadcrumb -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm font-label text-label-sm uppercase tracking-wider text-on-surface-variant">
+          <a href="../ironveil-home/IronveilHome.html" class="hover:text-on-surface">Home</a>
+          <span>/</span>
+          <a href="../ironveil-home/IronveilHome.html#shop" class="hover:text-on-surface">Protein</a>
+          <span>/</span>
+          <span class="text-primary">Whey Isolate 01</span>
+        </nav>
+
+        <!-- 2-Column Product Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Image Gallery with Hover Zoom & Thumbnails -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="group relative rounded-lg bg-surface-container border border-outline-variant overflow-hidden aspect-[4/5] flex items-center justify-center">
+              <img id="pdp-main-img" src="images/image_1.png" alt="IRONVEIL Whey Isolate 01 studio view" class="w-full h-full object-cover teal-orange-grade transition-transform duration-surface-enter group-hover:scale-110">
+              <div class="absolute top-4 left-4 px-gutter-md py-gutter-xs rounded bg-surface/90 border border-outline-variant">
+                <span id="pdp-gallery-badge" class="font-label text-label-sm uppercase tracking-wider text-secondary">Lab Verified • Lot #IV-2026-084</span>
+              </div>
+              <div class="absolute bottom-4 right-4 px-gutter-sm py-gutter-xs rounded bg-surface/85 border border-outline-variant flex items-center gap-gutter-xs text-on-surface-variant">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">zoom_in</span>
+                <span class="font-label text-label-sm uppercase">Hover to Zoom</span>
+              </div>
+            </div>
+
+            <!-- Gallery Thumbnails -->
+            <div class="grid grid-cols-3 gap-gutter-md">
+              <button type="button" onclick="setGalleryImage(&#39;../../images/product_whey_obsidian.jpg&#39;, &#39;Studio Front — Whey Isolate 01&#39;, this)" class="gallery-thumb rounded-md border-2 border-primary overflow-hidden h-24 bg-surface-container">
+                <img src="images/image_1.png" alt="Tub front view" class="w-full h-full object-cover">
+              </button>
+              <button type="button" onclick="setGalleryImage(&#39;../../images/journal_nutrition.jpg&#39;, &#39;Micro-Filtered Powder &amp; Scoop&#39;, this)" class="gallery-thumb rounded-md border border-outline-variant overflow-hidden h-24 bg-surface-container hover:border-bone">
+                <img src="images/image_2.png" alt="Powder texture and stainless scoop" class="w-full h-full object-cover">
+              </button>
+              <button type="button" onclick="setGalleryImage(&#39;../../images/hero_shaker_burst.jpg&#39;, &#39;Instant Mixability Test&#39;, this)" class="gallery-thumb rounded-md border border-outline-variant overflow-hidden h-24 bg-surface-container hover:border-bone">
+                <img src="images/image_3.png" alt="Shaker mixability frame" class="w-full h-full object-cover">
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Product Info, Flavor Swatches, Purchase Options, Nutrition Panel -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase tracking-widest text-primary">Grass-Fed Isolate • 30 Servings</span>
+                <a href="#reviews" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface tabular-nums">★ 4.9 (412 Verified Reviews)</a>
+              </div>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-headline-lg lg:text-display-lg uppercase text-on-surface">
+                Whey Isolate <span class="font-editorial italic lowercase text-primary font-normal">01</span>
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant">
+                25g cold-filtered whey protein isolate with 5.5g naturally occurring BCAAs per scoop. Zero gums, zero amino spiking, every milligram disclosed.
+              </p>
+            </div>
+
+            <!-- Flavor Swatches -->
+            <div class="flex flex-col gap-gutter-sm p-gutter-md rounded-md bg-surface-container border border-outline-variant">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Flavor</span>
+                <span id="pdp-flavor-name" class="font-label text-label-lg text-on-surface">Obsidian Cocoa</span>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <button type="button" onclick="selectFlavor(&#39;obsidian-cocoa&#39;, this)" aria-pressed="true" class="flavor-swatch flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm uppercase tracking-wider">
+                  <span class="w-3 h-3 rounded-full bg-obsidian border border-bone/40"></span>
+                  Obsidian Cocoa
+                </button>
+                <button type="button" onclick="selectFlavor(&#39;cold-brew&#39;, this)" aria-pressed="false" class="flavor-swatch flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm uppercase tracking-wider hover:border-bone">
+                  <span class="w-3 h-3 rounded-full bg-surface-container border border-primary"></span>
+                  Cold Brew Espresso
+                </button>
+                <button type="button" onclick="selectFlavor(&#39;vanilla-bean&#39;, this)" aria-pressed="false" class="flavor-swatch flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm uppercase tracking-wider hover:border-bone">
+                  <span class="w-3 h-3 rounded-full bg-bone border border-outline"></span>
+                  Vanilla Bean
+                </button>
+              </div>
+            </div>
+
+            <!-- Purchase Mode (One-time vs Subscribe & Save 15%) -->
+            <div class="flex flex-col gap-gutter-sm">
+              <label class="flex items-center justify-between p-gutter-md rounded-md bg-surface-container border-2 border-primary cursor-pointer">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="radio" name="purchase-mode" value="sub" checked onchange="setPurchaseMode(&#39;sub&#39;)" class="text-primary focus:ring-primary bg-surface-container-low border-outline-variant">
+                  <div>
+                    <span class="font-title text-body-md text-on-surface block">Subscribe &amp; Save 15%</span>
+                    <span class="font-label text-label-sm text-on-surface-variant">Deliver every 30 days • Cancel anytime</span>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-secondary tabular-nums">$45.90</span>
+              </label>
+
+              <label class="flex items-center justify-between p-gutter-md rounded-md bg-surface-container border border-outline-variant cursor-pointer hover:border-outline">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="radio" name="purchase-mode" value="once" onchange="setPurchaseMode(&#39;once&#39;)" class="text-primary focus:ring-primary bg-surface-container-low border-outline-variant">
+                  <div>
+                    <span class="font-title text-body-md text-on-surface block">One-Time Purchase</span>
+                    <span class="font-label text-label-sm text-on-surface-variant">In stock (38 tubs ready to ship)</span>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-on-surface tabular-nums">$54.00</span>
+              </label>
+            </div>
+
+            <!-- Primary Add to Cart CTA -->
+            <button id="main-pdp-atc" type="button" onclick="addPdpToCart()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-primary text-on-primary font-label uppercase tracking-wider transition-transform duration-state-change hover:scale-[1.01]">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              <span id="pdp-atc-label" data-design-text-token="label-lg" class="text-label-lg tabular-nums">Add to Cart — $45.90</span>
+            </button>
+
+            <!-- Dynamic Expandable Nutrition Facts Panel -->
+            <div class="rounded-md bg-surface-container border border-outline-variant overflow-hidden">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+                  <div>
+                    <h2 class="font-headline text-headline-md uppercase text-on-surface">Nutrition Facts</h2>
+                    <span id="nf-serving-size" class="font-label text-label-sm text-on-surface-variant tabular-nums">Serving Size: 1 Scoop (31g) • 30 Servings</span>
+                  </div>
+                  <span id="nf-calories" class="font-display text-headline-lg text-primary tabular-nums">120 kcal</span>
+                </div>
+
+                <!-- Core Macros (Updates with Flavor Swatch) -->
+                <div class="grid grid-cols-4 gap-gutter-sm text-center py-gutter-sm border-b border-outline-variant">
+                  <div class="flex flex-col">
+                    <span id="nf-protein" class="font-title text-title-md text-on-surface tabular-nums">25g</span>
+                    <span class="font-label text-label-sm uppercase text-on-surface-variant">Protein</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span id="nf-carbs" class="font-title text-title-md text-on-surface tabular-nums">2g</span>
+                    <span class="font-label text-label-sm uppercase text-on-surface-variant">Carbs</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span id="nf-fat" class="font-title text-title-md text-on-surface tabular-nums">1g</span>
+                    <span class="font-label text-label-sm uppercase text-on-surface-variant">Fat</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span id="nf-sugar" class="font-title text-title-md text-secondary tabular-nums">0g</span>
+                    <span class="font-label text-label-sm uppercase text-on-surface-variant">Added Sugar</span>
+                  </div>
+                </div>
+
+                <button id="nf-toggle-btn" type="button" aria-expanded="false" onclick="toggleNutritionDetails()" class="flex items-center justify-between w-full font-label text-label-sm uppercase tracking-wider text-primary hover:underline">
+                  <span id="nf-toggle-text">Expand Full Amino &amp; Ingredient Panel</span>
+                  <span id="nf-toggle-icon" class="material-symbols-outlined text-title-md transition-transform">expand_more</span>
+                </button>
+
+                <div id="nf-expanded-panel" hidden class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant font-body text-body-md text-on-surface-variant">
+                  <div class="flex justify-between tabular-nums"><span>L-Leucine (BCAA)</span><span class="text-on-surface">2,750 mg</span></div>
+                  <div class="flex justify-between tabular-nums"><span>L-Isoleucine (BCAA)</span><span class="text-on-surface">1,420 mg</span></div>
+                  <div class="flex justify-between tabular-nums"><span>L-Valine (BCAA)</span><span class="text-on-surface">1,330 mg</span></div>
+                  <div class="flex justify-between tabular-nums"><span>Sodium</span><span class="text-on-surface">110 mg</span></div>
+                  <div class="flex justify-between tabular-nums"><span>Potassium</span><span class="text-on-surface">190 mg</span></div>
+                  <p id="nf-ingredients" class="pt-gutter-sm text-label-sm text-on-surface-variant">
+                    Ingredients: Cold-Filtered Grass-Fed Whey Protein Isolate, Dutch-Process Organic Cocoa, Sunflower Lecithin, Sea Salt, Monk Fruit Extract.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO USE: 3-STEP TIMELINE -->
+    <section class="bg-surface-container-low py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm uppercase tracking-widest text-primary">Daily Protocol</span>
+          <h2 class="font-display text-headline-lg uppercase text-on-surface">How to use.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-display text-headline-lg text-primary tabular-nums">01</span>
+            <h3 class="font-title text-title-md text-on-surface">Measure 1 Level Scoop</h3>
+            <p class="font-body text-body-md text-on-surface-variant">31g delivers 25g complete whey isolate and 5.5g naturally occurring BCAAs.</p>
+          </div>
+          <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-display text-headline-lg text-primary tabular-nums">02</span>
+            <h3 class="font-title text-title-md text-on-surface">Shake 15 Seconds</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Mix with 8–10 oz cold water or milk. Cold-filtered isolate dissolves without clumping.</p>
+          </div>
+          <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-display text-headline-lg text-primary tabular-nums">03</span>
+            <h3 class="font-title text-title-md text-on-surface">Post-Training or Daily</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Consume within 30 minutes after your final working set or anytime to hit daily protein targets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS WITH STAR FILTERS -->
+    <section id="reviews" class="bg-surface py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary">412 Verified Buyers</span>
+            <h2 class="font-display text-headline-lg uppercase text-on-surface">Lifter Reviews.</h2>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Filter reviews by star rating">
+            <button type="button" onclick="filterReviews(&#39;all&#39;, this)" class="rev-filter-btn px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm uppercase">All (412)</button>
+            <button type="button" onclick="filterReviews(&#39;5&#39;, this)" class="rev-filter-btn px-gutter-md py-gutter-sm rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-bone">5 Stars</button>
+            <button type="button" onclick="filterReviews(&#39;4&#39;, this)" class="rev-filter-btn px-gutter-md py-gutter-sm rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-bone">4 Stars</button>
+          </div>
+        </div>
+
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article data-stars="5" class="review-card rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-primary">★★★★★</span>
+                <span class="font-label text-label-sm text-secondary">Verified Buyer</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Mixes clean in cold water</h3>
+              <p class="font-body text-body-md text-on-surface-variant">&#34;Obsidian Cocoa tastes like dark cacao without artificial sweetener aftertaste. Zero bloating before morning squats.&#34;</p>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant">Marcus T. • Dec 2026</span>
+          </article>
+
+          <article data-stars="5" class="review-card rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-primary">★★★★★</span>
+                <span class="font-label text-label-sm text-secondary">Verified Buyer</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">COA check sold me</h3>
+              <p class="font-body text-body-md text-on-surface-variant">&#34;Checked lot #IV-2026-084 right on the site. Worth paying for transparency when you take two scoops every day.&#34;</p>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant">Hannah L. • Nov 2026</span>
+          </article>
+
+          <article data-stars="4" class="review-card rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-primary">★★★★☆</span>
+                <span class="font-label text-label-sm text-secondary">Verified Buyer</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Cold Brew flavor is sharp</h3>
+              <p class="font-body text-body-md text-on-surface-variant">&#34;Great in oats and post-session shakes. Would love a 5lb bag option for heavy training blocks.&#34;</p>
+            </div>
+            <span class="font-label text-label-sm text-on-surface-variant">Devon R. • Nov 2026</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREQUENTLY BOUGHT TOGETHER -->
+    <section class="bg-surface-container-low py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary">Complete the Stack</span>
+            <h2 class="font-display text-headline-lg uppercase text-on-surface">Frequently bought together.</h2>
+          </div>
+          <button type="button" onclick="addBundleToCart()" class="px-gutter-lg py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider">Add Stack to Cart — $122.00</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex items-center gap-gutter-md">
+            <img src="images/image_4.png" alt="Creatine Monohydrate" class="w-20 h-24 object-cover rounded">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-body-md text-on-surface">Creatine Monohydrate</h3>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums">$32.00 • 60 servings</span>
+              <button type="button" onclick="addQuickItem(&#39;creatine-mono-02&#39;, &#39;Creatine Monohydrate&#39;, 32.00, &#39;../../images/product_creatine_tub.jpg&#39;)" class="self-start font-label text-label-sm uppercase text-primary hover:underline">+ Add</button>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex items-center gap-gutter-md">
+            <img src="images/image_5.png" alt="Recovery Electrolytes" class="w-20 h-24 object-cover rounded">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-body-md text-on-surface">Recovery Electrolytes</h3>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums">$36.00 • 30 servings</span>
+              <button type="button" onclick="addQuickItem(&#39;recovery-electrolytes-04&#39;, &#39;Recovery Electrolytes&#39;, 36.00, &#39;../../images/product_electrolytes_tub.jpg&#39;)" class="self-start font-label text-label-sm uppercase text-primary hover:underline">+ Add</button>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-surface-container border border-outline-variant p-gutter-lg flex items-center gap-gutter-md">
+            <img src="images/image_6.png" alt="Pre-Workout Ignition" class="w-20 h-24 object-cover rounded">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-body-md text-on-surface">Pre-Workout Ignition</h3>
+              <span class="font-label text-label-sm text-on-surface-variant tabular-nums">$46.00 • 25 servings</span>
+              <button type="button" onclick="addQuickItem(&#39;pre-ignition-03&#39;, &#39;Pre-Workout Ignition&#39;, 46.00, &#39;../../images/product_preworkout_tub.jpg&#39;)" class="self-start font-label text-label-sm uppercase text-primary hover:underline">+ Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (Shell Parity) -->
+  <footer class="bg-surface pt-section pb-gutter-xl px-gutter-md lg:px-page-margin border-t border-outline-variant">
+    <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+      <div class="text-center flex flex-col items-center gap-gutter-sm py-gutter-xl border-b border-outline-variant">
+        <span class="font-label text-label-sm uppercase tracking-widest text-primary">The End.</span>
+        <p class="font-editorial italic text-editorial-lg text-on-surface">Your next set starts now.</p>
+        <div class="font-display text-display-lg lg:text-display-xl uppercase tracking-tight text-on-surface/90 select-none">IRONVEIL</div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md text-on-surface-variant font-label text-label-sm uppercase tracking-wider">
+        <div class="flex flex-wrap gap-gutter-lg">
+          <a href="../ironveil-home/IronveilHome.html#shop" class="hover:text-on-surface">Shop</a>
+          <a href="../ironveil-home/IronveilHome.html#faq" class="hover:text-on-surface">Support</a>
+          <a href="../ironveil-home/IronveilHome.html#faq" class="hover:text-on-surface">Shipping</a>
+          <a href="../ironveil-home/IronveilHome.html#faq" class="hover:text-on-surface">Returns</a>
+          <a href="#privacy" class="hover:text-on-surface">Privacy</a>
+          <a href="#terms" class="hover:text-on-surface">Terms</a>
+        </div>
+        <span>© 2026 IRONVEIL Performance Labs</span>
+      </div>
+
+      <p class="font-body text-label-sm text-on-surface-variant max-w-4xl leading-relaxed">
+        These statements have not been evaluated by a health authority. Products are not intended to diagnose, treat, cure, or prevent any disease. Consult a doctor before use, especially if you are pregnant, nursing, under 18, or taking medication.
+      </p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <aside id="cart-drawer" hidden aria-label="Shopping Cart" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-surface-container border-l border-outline-variant p-gutter-xl flex flex-col justify-between shadow-2xl">
+    <div class="flex flex-col gap-gutter-lg overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+        <h2 class="font-headline text-headline-md uppercase text-on-surface">Your Stack</h2>
+        <button id="cart-close-btn" type="button" aria-label="Close cart" class="w-10 h-10 rounded border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span id="shipping-status-text" class="font-label text-label-sm text-on-surface-variant">Add $75.00 for free priority shipping</span>
+        <div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+          <div id="shipping-progress-bar" class="h-full bg-secondary transition-all duration-state-change" style="width: 0%"></div>
+        </div>
+      </div>
+      <div id="cart-items-container" class="flex flex-col gap-gutter-md"></div>
+    </div>
+    <div class="border-t border-outline-variant pt-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span class="font-label text-label-lg uppercase text-on-surface-variant">Subtotal</span>
+        <span id="cart-subtotal" class="font-title text-title-md text-on-surface tabular-nums">$0.00</span>
+      </div>
+      <button type="button" onclick="alert(&#39;Mock Checkout: Connect Shopify Storefront API or Stripe Checkout keys in production.&#39;)" class="w-full py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <script data-stitch-original-script="be3926ed31ebe0af===../../images/product_whey_obsidian.jpg|||be3926ed31ebe0af===../../images/product_whey_obsidian.jpg|||088495138169b769===../../images/product_creatine_tub.jpg|||c1fa171a432e59c5===../../images/product_electrolytes_tub.jpg">
+    const FLAVORS = {
+      'obsidian-cocoa': {
+        name: 'Obsidian Cocoa',
+        kcal: '120 kcal',
+        protein: '25g',
+        carbs: '2g',
+        fat: '1g',
+        sugar: '0g',
+        ingredients: 'Ingredients: Cold-Filtered Grass-Fed Whey Protein Isolate, Dutch-Process Organic Cocoa, Sunflower Lecithin, Sea Salt, Monk Fruit Extract.'
+      },
+      'cold-brew': {
+        name: 'Cold Brew Espresso',
+        kcal: '115 kcal',
+        protein: '25g',
+        carbs: '1.5g',
+        fat: '0.5g',
+        sugar: '0g',
+        ingredients: 'Ingredients: Cold-Filtered Grass-Fed Whey Protein Isolate, Freeze-Dried Arabica Coffee Extract (45mg natural caffeine), Sunflower Lecithin, Sea Salt, Monk Fruit Extract.'
+      },
+      'vanilla-bean': {
+        name: 'Vanilla Bean',
+        kcal: '110 kcal',
+        protein: '25g',
+        carbs: '1g',
+        fat: '0.5g',
+        sugar: '0g',
+        ingredients: 'Ingredients: Cold-Filtered Grass-Fed Whey Protein Isolate, Madagascar Vanilla Bean Powder, Sunflower Lecithin, Sea Salt, Monk Fruit Extract.'
+      }
+    };
+
+    let selectedFlavorKey = 'obsidian-cocoa';
+    let purchaseMode = 'sub';
+    let cart = [];
+
+    function selectFlavor(key, btn) {
+      selectedFlavorKey = key;
+      const f = FLAVORS[key];
+      document.getElementById('pdp-flavor-name').textContent = f.name;
+      document.getElementById('nf-calories').textContent = f.kcal;
+      document.getElementById('nf-protein').textContent = f.protein;
+      document.getElementById('nf-carbs').textContent = f.carbs;
+      document.getElementById('nf-fat').textContent = f.fat;
+      document.getElementById('nf-sugar').textContent = f.sugar;
+      document.getElementById('nf-ingredients').textContent = f.ingredients;
+
+      document.querySelectorAll('.flavor-swatch').forEach(b => {
+        b.className = 'flavor-swatch flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm uppercase tracking-wider hover:border-bone';
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.className = 'flavor-swatch flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm uppercase tracking-wider';
+      btn.setAttribute('aria-pressed', 'true');
+    }
+
+    function setPurchaseMode(mode) {
+      purchaseMode = mode;
+      const price = mode === 'sub' ? '$45.90' : '$54.00';
+      document.getElementById('pdp-atc-label').textContent = `Add to Cart — ${price}`;
+    }
+
+    function setGalleryImage(src, label, btn) {
+      document.getElementById('pdp-main-img').src = src;
+      document.getElementById('pdp-gallery-badge').textContent = label;
+      document.querySelectorAll('.gallery-thumb').forEach(b => {
+        b.className = 'gallery-thumb rounded-md border border-outline-variant overflow-hidden h-24 bg-surface-container hover:border-bone';
+      });
+      btn.className = 'gallery-thumb rounded-md border-2 border-primary overflow-hidden h-24 bg-surface-container';
+    }
+
+    function toggleNutritionDetails() {
+      const panel = document.getElementById('nf-expanded-panel');
+      const btn = document.getElementById('nf-toggle-btn');
+      const icon = document.getElementById('nf-toggle-icon');
+      const isHidden = panel.hidden;
+      panel.hidden = !isHidden;
+      btn.setAttribute('aria-expanded', String(isHidden));
+      icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+      document.getElementById('nf-toggle-text').textContent = isHidden ? 'Collapse Amino & Ingredient Panel' : 'Expand Full Amino & Ingredient Panel';
+    }
+
+    function filterReviews(stars, btn) {
+      document.querySelectorAll('.rev-filter-btn').forEach(b => {
+        b.className = 'rev-filter-btn px-gutter-md py-gutter-sm rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm uppercase hover:border-bone';
+      });
+      btn.className = 'rev-filter-btn px-gutter-md py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-sm uppercase';
+      document.querySelectorAll('.review-card').forEach(card => {
+        card.hidden = stars !== 'all' && card.dataset.stars !== stars;
+      });
+    }
+
+    function addPdpToCart() {
+      const price = purchaseMode === 'sub' ? 45.90 : 54.00;
+      const label = `Whey Isolate 01 (${FLAVORS[selectedFlavorKey].name})`;
+      addQuickItem(`whey-${selectedFlavorKey}-${purchaseMode}`, label, price, 'https://lh3.googleusercontent.com/aida/ALJJyrACDHTFrwIz19Ps_A9fq4efb7IPob4Jc1Tlq0NjPLQRUPPROxQ95ToM8LtlXwXCzu3Lb50FC0PEsb3g07nGf0fcw9uvFylB3sHEX6jZiGF_4u4y4xm3X2pJZSEY3HUV_QWVDJSYcB57FpwSI_KXBu6D1bklF5EZJr7NISWG0AidtWbDr_T0pILsFfRC9EcAZ5QXKDF8XtMxOgr9fuWpXzBD5hSEAhOVCldWjzhTSGk2KAtS_B8pN0vTSPDR-MwjbA');
+    }
+
+    function addBundleToCart() {
+      addQuickItem('whey-bundle', 'Whey Isolate 01', 54.00, 'https://lh3.googleusercontent.com/aida/ALJJyrACDHTFrwIz19Ps_A9fq4efb7IPob4Jc1Tlq0NjPLQRUPPROxQ95ToM8LtlXwXCzu3Lb50FC0PEsb3g07nGf0fcw9uvFylB3sHEX6jZiGF_4u4y4xm3X2pJZSEY3HUV_QWVDJSYcB57FpwSI_KXBu6D1bklF5EZJr7NISWG0AidtWbDr_T0pILsFfRC9EcAZ5QXKDF8XtMxOgr9fuWpXzBD5hSEAhOVCldWjzhTSGk2KAtS_B8pN0vTSPDR-MwjbA');
+      addQuickItem('creatine-mono-02', 'Creatine Monohydrate', 32.00, 'https://lh3.googleusercontent.com/aida/ALJJyrD-y1K5UvEkJ746HpAQh5LYe-0FYW_Cas7LaX-Cmo8Z3wUqhcQj4n_ZBv1T9s8hyc4-ozPEZhPdFWJ-_KXyqJIl51eLh0sdCn5jGEbG8lAMXK_cfKZu1K3NXFW0S7cPYMJ_h8DjVrHFdaR9JictGsmSr8f8GXtMTkts6jvk-bcWoeanwe0rKmwFOGQ02hPDRvGW3cNGxIKBXabV-eJDFpFonOb7tv5buEnSCDvy2wWfXxcmv6LVqiZceyfgEdUN');
+      addQuickItem('recovery-electrolytes-04', 'Recovery Electrolytes', 36.00, 'https://lh3.googleusercontent.com/aida/ALJJyrBpjf62JrjEYc_tmFTIRfBm1OX2F_Kp6iDxOuBi30ypHgTj5PXTqg4DsKmyXRu8S_W1trMmyPF_aI3OvYv1341wJmkUIeUjDlWiz55iZpEKIXn6_A3HhF5UvDLtflWDd0UpHmNun29QAt0sabHQM8EpQKcF-2PNtxr2iFhgvPYhGmwLwBU9i93l8YL6dErf3dXcl32qLbkCQr4KDsNW3tU5Jj-00VMUA93BVZw53ifgketNSuyPj0QPPA4IP6iuLAdRVyE');
+    }
+
+    function addQuickItem(id, name, price, img) {
+      const existing = cart.find(i => i.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, name, price, img, qty: 1 });
+      updateCartUI();
+      document.getElementById('cart-drawer').hidden = false;
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      document.getElementById('cart-count-badge').textContent = count;
+      document.getElementById('cart-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+      const pct = Math.min(100, (subtotal / 75) * 100);
+      document.getElementById('shipping-progress-bar').style.width = `${pct}%`;
+      document.getElementById('shipping-status-text').textContent = subtotal >= 75
+        ? 'Unlocked: Free Priority Shipping'
+        : `Add $${(75 - subtotal).toFixed(2)} for free priority shipping`;
+
+      const container = document.getElementById('cart-items-container');
+      if (cart.length === 0) {
+        container.innerHTML = `<div class="py-gutter-xl text-center text-on-surface-variant font-body text-body-md">Your stack is empty.</div>`;
+        return;
+      }
+      container.innerHTML = cart.map(item => `
+        <div class="flex items-center justify-between gap-gutter-md p-gutter-md rounded bg-surface-container-low border border-outline-variant">
+          <img src="${item.img}" alt="${item.name}" class="w-14 h-16 object-cover rounded" />
+          <div class="flex-1">
+            <p class="font-title text-body-md text-on-surface">${item.name}</p>
+            <p class="font-label text-label-sm text-on-surface-variant tabular-nums">$${item.price.toFixed(2)}</p>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="changeQty('${item.id}', -1)" class="w-7 h-7 rounded border border-outline-variant text-on-surface">-</button>
+            <span class="w-6 text-center font-label text-label-sm tabular-nums">${item.qty}</span>
+            <button type="button" onclick="changeQty('${item.id}', 1)" class="w-7 h-7 rounded border border-outline-variant text-on-surface">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('cart-open-btn').addEventListener('click', () => document.getElementById('cart-drawer').hidden = false);
+    document.getElementById('cart-close-btn').addEventListener('click', () => document.getElementById('cart-drawer').hidden = true);
+    updateCartUI();
+  </script>
+
+
+</body></html>

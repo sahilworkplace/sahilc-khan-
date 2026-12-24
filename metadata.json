@@ -1,0 +1,6 @@
+{
+  "name": "IRONVEIL — Performance Nutrition",
+  "description": "Immersive cinematic sports nutrition e-commerce experience with interactive 3D showcases, product showroom, and demo batch verification portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,570 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batch Verification Portal — IRONVEIL</title>
+  <meta name="description" content="Verify any IRONVEIL supplement batch code for independent third-party potency, heavy metals, and microbial screening results.">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0A0A0B',
+        'bone': '#F4F1EA',
+        'ember': '#FF5A1F',
+        'steel': '#7A7F87',
+        'lime': '#D4FF3A',
+        'surface': '#0A0A0B',
+        'on-surface': '#F4F1EA',
+        'surface-container-low': '#121214',
+        'surface-container': '#18181B',
+        'surface-container-high': '#222226',
+        'on-surface-variant': '#A8ADB5',
+        'primary': '#FF5A1F',
+        'on-primary': '#0A0A0B',
+        'secondary': '#D4FF3A',
+        'on-secondary': '#0A0A0B',
+        'outline': '#7A7F87',
+        'outline-variant': '#2C2C32',
+        'error': '#FF5449',
+        'on-error': '#0A0A0B',
+        'success': '#C8F32C',
+        'on-success': '#0A0A0B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'editorial': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['120px', { lineHeight: '112px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['48px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'editorial-lg': ['44px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'editorial-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'editorial-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '300ms',
+        'surface-enter': '900ms',
+        'surface-exit': '400ms',
+        'stagger-step': '60ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'stagger-step': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'stagger-step': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .film-grain {
+      background-image: radial-gradient(rgba(244, 241, 234, 0.08) 1px, transparent 0);
+      background-size: 3px 3px;
+      opacity: 0.05;
+      pointer-events: none;
+    }
+    @keyframes scanSweep {
+      0% { transform: translateY(0%); opacity: 0.95; }
+      100% { transform: translateY(420px); opacity: 0.15; }
+    }
+    .scanning .scan-line {
+      animation: scanSweep 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- Global Film Grain Overlay -->
+  <div class="fixed inset-0 z-40 film-grain" aria-hidden="true"></div>
+
+  <!-- Announcement Bar (Shell Parity) -->
+  <div class="relative z-30 bg-surface-container-low border-b border-outline-variant py-gutter-xs px-gutter-md text-center overflow-hidden">
+    <div class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant">
+      Free shipping over $75  •  Lab-tested every batch  •  Zero proprietary blends
+    </div>
+  </div>
+
+  <!-- Main Sticky / Frosted Navbar (Shell Parity) -->
+  <header id="main-navbar" class="sticky top-0 z-30 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../ironveil-home/IronveilHome.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary rounded">
+        <span class="inline-flex w-7 h-7 items-center justify-center rounded-sm bg-primary text-on-primary font-display text-title-md">IV</span>
+        <span class="font-display text-headline-md uppercase tracking-wider text-on-surface">IRONVEIL</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../ironveil-home/IronveilHome.html#shop" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Shop</a>
+        <a href="../ironveil-home/IronveilHome.html#formula" class="font-label text-label-lg uppercase tracking-wider text-primary transition-colors">Science</a>
+        <a href="../ironveil-home/IronveilHome.html#results" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Results</a>
+        <a href="../ironveil-home/IronveilHome.html#athletes" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Athletes</a>
+        <a href="../ironveil-home/IronveilHome.html#journal" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors">Journal</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="sound-toggle-btn" type="button" aria-label="Toggle cinematic sound" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors">
+          <span id="sound-icon" class="material-symbols-outlined text-title-md">volume_off</span>
+        </button>
+
+        <button id="search-open-btn" type="button" aria-label="Search supplements (Ctrl+K)" class="inline-flex items-center gap-gutter-xs px-gutter-md h-10 rounded border border-outline-variant bg-surface-container text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          <span class="hidden sm:inline font-label text-label-sm uppercase tracking-wider">Search</span>
+        </button>
+
+        <button id="cart-open-btn" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center gap-gutter-xs px-gutter-md h-10 rounded bg-primary text-on-primary font-label uppercase tracking-wider transition-transform duration-state-change hover:scale-[1.02]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg tabular-nums" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- PORTAL HEADER & LOT LOOKUP -->
+    <section class="bg-surface py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-block w-2 h-2 rounded-full bg-secondary"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-secondary">ISO/IEC 17025 Third-Party Verification</span>
+          </div>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-headline-lg lg:text-display-lg uppercase text-on-surface text-balance">
+            Don&#39;t trust us. Check the <span class="font-editorial italic lowercase text-primary font-normal">batch.</span>
+          </h1>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-2xl">
+            Every IRONVEIL production lot is independently assayed for label potency, heavy metals, and microbial safety before release. Enter your tub&#39;s lot code below.
+          </p>
+        </div>
+
+        <!-- Lookup Form -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+          <form id="portal-batch-form" class="flex flex-wrap sm:flex-nowrap gap-gutter-sm">
+            <label for="portal-batch-input" class="sr-only">Enter batch lot code</label>
+            <input id="portal-batch-input" type="text" value="IV-2026-084" placeholder="Enter lot code (e.g. IV-2026-084)" class="flex-1 rounded bg-surface-container border border-outline-variant px-gutter-md py-gutter-md text-on-surface font-label text-label-lg uppercase tracking-wider focus:border-primary focus:ring-0">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-gutter-lg py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider hover:opacity-90 transition-opacity">
+              Verify Lot
+            </button>
+          </form>
+          <div id="batch-error-msg" hidden class="font-label text-label-sm text-error">
+            Lot code not found in placeholder ledger. Try IV-2026-084, IV-2026-109, IV-2026-142, or IV-2026-177.
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <span class="font-label text-label-sm text-on-surface-variant">Sample lots:</span>
+            <button type="button" onclick="loadBatch(&#39;IV-2026-084&#39;)" class="font-label text-label-sm text-primary underline">IV-2026-084</button>
+            <button type="button" onclick="loadBatch(&#39;IV-2026-109&#39;)" class="font-label text-label-sm text-primary underline">IV-2026-109</button>
+            <button type="button" onclick="loadBatch(&#39;IV-2026-142&#39;)" class="font-label text-label-sm text-primary underline">IV-2026-142</button>
+            <button type="button" onclick="loadBatch(&#39;IV-2026-177&#39;)" class="font-label text-label-sm text-primary underline">IV-2026-177</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVE CERTIFICATE OF ANALYSIS (COA) INSPECTOR -->
+    <section class="bg-surface-container-low py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Product & Lot Metadata -->
+        <div class="lg:col-span-4 rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="relative rounded overflow-hidden bg-surface-container-low h-64">
+            <img id="coa-prod-img" src="images/image_1.png" alt="Whey Isolate 01 batch container" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 px-gutter-sm py-gutter-xs rounded bg-surface/90 border border-outline-variant font-label text-label-sm uppercase text-secondary">Verified Pass</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="coa-prod-cat" class="font-label text-label-sm uppercase tracking-wider text-primary">Protein • Lot #IV-2026-084</span>
+            <h2 id="coa-prod-name" class="font-headline text-headline-md uppercase text-on-surface">Whey Isolate 01</h2>
+            <p id="coa-prod-flavor" class="font-body text-body-md text-on-surface-variant">Obsidian Cocoa • 30 Servings</p>
+          </div>
+
+          <dl class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-outline-variant font-label text-label-sm">
+            <div>
+              <dt class="text-on-surface-variant uppercase">Manufacture Date</dt>
+              <dd id="coa-mfg-date" class="text-on-surface tabular-nums mt-gutter-xs">2026-09-14</dd>
+            </div>
+            <div>
+              <dt class="text-on-surface-variant uppercase">Expiration Date</dt>
+              <dd id="coa-exp-date" class="text-on-surface tabular-nums mt-gutter-xs">2028-09-14</dd>
+            </div>
+            <div class="col-span-2">
+              <dt class="text-on-surface-variant uppercase">Accredited Lab (Placeholder)</dt>
+              <dd class="text-on-surface mt-gutter-xs">Apex Analytical Labs — ISO/IEC 17025</dd>
+            </div>
+          </dl>
+
+          <button type="button" onclick="openCoaModal()" class="w-full py-gutter-md rounded border border-outline-variant text-on-surface font-label text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors">
+            Inspect Full COA Sheet
+          </button>
+        </div>
+
+        <!-- Right: Analytical Assay Results & Status Chips -->
+        <div id="coa-report-card" class="lg:col-span-8 relative rounded-md bg-surface-container border border-outline-variant p-gutter-xl overflow-hidden flex flex-col gap-gutter-lg">
+          <div class="scan-line absolute inset-x-0 top-0 h-1 bg-secondary pointer-events-none opacity-0" aria-hidden="true"></div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+            <div>
+              <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Certificate of Analysis Summary</span>
+              <h3 id="coa-report-title" class="font-title text-title-md text-on-surface tabular-nums">Report #COA-IV-2026-084</h3>
+            </div>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-secondary font-label text-label-sm uppercase">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check_circle</span>
+                Potency: Pass
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-secondary font-label text-label-sm uppercase">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check_circle</span>
+                Heavy Metals: Pass
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-secondary font-label text-label-sm uppercase">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check_circle</span>
+                Microbes: Pass
+              </span>
+            </div>
+          </div>
+
+          <!-- Detailed Assay Table -->
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant font-label text-label-sm uppercase tracking-wider text-on-surface-variant">
+                  <th class="py-gutter-sm pr-gutter-md">Test Parameter</th>
+                  <th class="py-gutter-sm pr-gutter-md">Method</th>
+                  <th class="py-gutter-sm pr-gutter-md">Specification</th>
+                  <th class="py-gutter-sm pr-gutter-md">Measured Result</th>
+                  <th class="py-gutter-sm">Status</th>
+                </tr>
+              </thead>
+              <tbody id="coa-assay-tbody" class="font-body text-body-md divide-y divide-outline-variant">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <p class="font-label text-label-sm text-on-surface-variant">
+            Placeholder analytical data shown for demonstration until live laboratory COA records are connected.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RECENT VERIFIED LOTS LEDGER -->
+    <section class="bg-surface py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary">Public Ledger</span>
+            <h2 class="font-display text-headline-lg uppercase text-on-surface">Recent Verified Production Lots.</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Select any lot to inspect</span>
+        </div>
+
+        <div class="overflow-x-auto rounded-md border border-outline-variant bg-surface-container">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant font-label text-label-sm uppercase tracking-wider text-on-surface-variant">
+                <th class="p-gutter-md">Lot Code</th>
+                <th class="p-gutter-md">Product</th>
+                <th class="p-gutter-md">Potency Assay</th>
+                <th class="p-gutter-md">Heavy Metals</th>
+                <th class="p-gutter-md">Microbial</th>
+                <th class="p-gutter-md text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody class="font-body text-body-md divide-y divide-outline-variant">
+              <tr class="hover:bg-surface-container-high transition-colors">
+                <td class="p-gutter-md font-label text-label-lg text-on-surface tabular-nums">IV-2026-084</td>
+                <td class="p-gutter-md text-on-surface">Whey Isolate 01 (Obsidian Cocoa)</td>
+                <td class="p-gutter-md text-secondary tabular-nums">101.2% Label Claim</td>
+                <td class="p-gutter-md text-on-surface-variant">Pass (&lt;0.05 ppm)</td>
+                <td class="p-gutter-md text-on-surface-variant">Negative</td>
+                <td class="p-gutter-md text-right"><button type="button" onclick="loadBatch(&#39;IV-2026-084&#39;)" class="font-label text-label-sm uppercase text-primary hover:underline">Inspect</button></td>
+              </tr>
+              <tr class="hover:bg-surface-container-high transition-colors">
+                <td class="p-gutter-md font-label text-label-lg text-on-surface tabular-nums">IV-2026-109</td>
+                <td class="p-gutter-md text-on-surface">Creatine Monohydrate</td>
+                <td class="p-gutter-md text-secondary tabular-nums">99.8% Purity (HPLC)</td>
+                <td class="p-gutter-md text-on-surface-variant">Pass (&lt;0.02 ppm)</td>
+                <td class="p-gutter-md text-on-surface-variant">Negative</td>
+                <td class="p-gutter-md text-right"><button type="button" onclick="loadBatch(&#39;IV-2026-109&#39;)" class="font-label text-label-sm uppercase text-primary hover:underline">Inspect</button></td>
+              </tr>
+              <tr class="hover:bg-surface-container-high transition-colors">
+                <td class="p-gutter-md font-label text-label-lg text-on-surface tabular-nums">IV-2026-142</td>
+                <td class="p-gutter-md text-on-surface">Pre-Workout Ignition (Blood Orange)</td>
+                <td class="p-gutter-md text-secondary tabular-nums">100.4% Active Assay</td>
+                <td class="p-gutter-md text-on-surface-variant">Pass (&lt;0.04 ppm)</td>
+                <td class="p-gutter-md text-on-surface-variant">Negative</td>
+                <td class="p-gutter-md text-right"><button type="button" onclick="loadBatch(&#39;IV-2026-142&#39;)" class="font-label text-label-sm uppercase text-primary hover:underline">Inspect</button></td>
+              </tr>
+              <tr class="hover:bg-surface-container-high transition-colors">
+                <td class="p-gutter-md font-label text-label-lg text-on-surface tabular-nums">IV-2026-177</td>
+                <td class="p-gutter-md text-on-surface">Recovery Electrolytes (Salted Citrus)</td>
+                <td class="p-gutter-md text-secondary tabular-nums">100.9% Mineral Assay</td>
+                <td class="p-gutter-md text-on-surface-variant">Pass (&lt;0.03 ppm)</td>
+                <td class="p-gutter-md text-on-surface-variant">Negative</td>
+                <td class="p-gutter-md text-right"><button type="button" onclick="loadBatch(&#39;IV-2026-177&#39;)" class="font-label text-label-sm uppercase text-primary hover:underline">Inspect</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTING METHODOLOGY -->
+    <section class="bg-surface-container-low py-section px-gutter-md lg:px-page-margin border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-wider text-primary">Stage 01 • Identity &amp; Potency</span>
+          <h3 class="font-title text-title-md text-on-surface">HPLC &amp; Kjeldahl Assay</h3>
+          <p class="font-body text-body-md text-on-surface-variant">Confirms active ingredient concentrations match the exact milligram amounts printed on the label.</p>
+        </div>
+        <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-wider text-primary">Stage 02 • Heavy Metals</span>
+          <h3 class="font-title text-title-md text-on-surface">ICP-MS Screening</h3>
+          <p class="font-body text-body-md text-on-surface-variant">Measures lead, arsenic, cadmium, and mercury down to parts per billion against USP limits.</p>
+        </div>
+        <div class="rounded-md bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-wider text-primary">Stage 03 • Microbiology</span>
+          <h3 class="font-title text-title-md text-on-surface">Pathogen Clearance</h3>
+          <p class="font-body text-body-md text-on-surface-variant">Every finished lot is screened for total plate count, yeast, mold, E. coli, and Salmonella before shipping.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (Shell Parity) -->
+  <footer class="bg-surface pt-section pb-gutter-xl px-gutter-md lg:px-page-margin border-t border-outline-variant">
+    <div class="max-w-[1440px] mx-auto flex flex-col gap-gutter-xl">
+      <div class="text-center flex flex-col items-center gap-gutter-sm py-gutter-xl border-b border-outline-variant">
+        <span class="font-label text-label-sm uppercase tracking-widest text-primary">The End.</span>
+        <p class="font-editorial italic text-editorial-lg text-on-surface">Your next set starts now.</p>
+        <div class="font-display text-display-lg lg:text-display-xl uppercase tracking-tight text-on-surface/90 select-none">IRONVEIL</div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md text-on-surface-variant font-label text-label-sm uppercase tracking-wider">
+        <div class="flex flex-wrap gap-gutter-lg">
+          <a href="../ironveil-home/IronveilHome.html#shop" class="hover:text-on-surface">Shop</a>
+          <a href="../ironveil-home/IronveilHome.html#faq" class="hover:text-on-surface">Support</a>
+          <a href="../ironveil-home/IronveilHome.html#faq" class="hover:text-on-surface">Shipping</a>
+          <a href="../ironveil-home/IronveilHome.html#faq" class="hover:text-on-surface">Returns</a>
+          <a href="#privacy" class="hover:text-on-surface">Privacy</a>
+          <a href="#terms" class="hover:text-on-surface">Terms</a>
+        </div>
+        <span>© 2026 IRONVEIL Performance Labs</span>
+      </div>
+
+      <p class="font-body text-label-sm text-on-surface-variant max-w-4xl leading-relaxed">
+        These statements have not been evaluated by a health authority. Products are not intended to diagnose, treat, cure, or prevent any disease. Consult a doctor before use, especially if you are pregnant, nursing, under 18, or taking medication.
+      </p>
+    </div>
+  </footer>
+
+  <!-- COA FULL SHEET MODAL -->
+  <div id="coa-modal" hidden role="dialog" aria-modal="true" aria-label="Full Certificate of Analysis Sheet" class="fixed inset-0 z-50 bg-surface/90 backdrop-blur-md p-gutter-xl flex items-center justify-center">
+    <div class="w-full max-w-2xl rounded-lg bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+        <div>
+          <span class="font-label text-label-sm uppercase tracking-wider text-secondary">Official Placeholder COA</span>
+          <h3 id="modal-coa-title" class="font-headline text-headline-md uppercase text-on-surface">Lot #IV-2026-084</h3>
+        </div>
+        <button id="coa-modal-close" type="button" aria-label="Close COA modal" class="w-10 h-10 rounded border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-on-surface-variant">
+        This lot passed all ISO/IEC 17025 analytical potency, ICP-MS heavy metal, and microbial pathogen screens. Live downloadable PDF certificates are connected when your lab portal keys are added.
+      </p>
+      <div class="flex justify-end">
+        <button type="button" onclick="document.getElementById(&#39;coa-modal&#39;).hidden = true" class="px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="be3926ed31ebe0af===../../images/product_whey_obsidian.jpg|||088495138169b769===../../images/product_creatine_tub.jpg|||7da84f338a9bcb37===../../images/product_preworkout_tub.jpg|||c1fa171a432e59c5===../../images/product_electrolytes_tub.jpg">
+    const BATCHES = {
+      'IV-2026-084': {
+        cat: 'Protein • Lot #IV-2026-084',
+        name: 'Whey Isolate 01',
+        flavor: 'Obsidian Cocoa • 30 Servings',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrACDHTFrwIz19Ps_A9fq4efb7IPob4Jc1Tlq0NjPLQRUPPROxQ95ToM8LtlXwXCzu3Lb50FC0PEsb3g07nGf0fcw9uvFylB3sHEX6jZiGF_4u4y4xm3X2pJZSEY3HUV_QWVDJSYcB57FpwSI_KXBu6D1bklF5EZJr7NISWG0AidtWbDr_T0pILsFfRC9EcAZ5QXKDF8XtMxOgr9fuWpXzBD5hSEAhOVCldWjzhTSGk2KAtS_B8pN0vTSPDR-MwjbA',
+        mfg: '2026-09-14',
+        exp: '2028-09-14',
+        assays: [
+          ['Protein Content', 'AOAC 991.20', '>= 25.0 g / scoop', '25.3 g (101.2%)', 'PASS'],
+          ['Lead (Pb)', 'ICP-MS', '< 0.50 ppm', '< 0.05 ppm', 'PASS'],
+          ['Arsenic (As)', 'ICP-MS', '< 1.50 ppm', '< 0.02 ppm', 'PASS'],
+          ['Mercury / Cadmium', 'ICP-MS', '< 0.30 ppm', '< 0.01 ppm', 'PASS'],
+          ['Total Plate Count', 'USP <2021>', '< 1,000 CFU/g', '< 10 CFU/g', 'PASS'],
+          ['E. coli / Salmonella', 'USP <2022>', 'Absent / 10g', 'Negative', 'PASS']
+        ]
+      },
+      'IV-2026-109': {
+        cat: 'Creatine • Lot #IV-2026-109',
+        name: 'Creatine Monohydrate',
+        flavor: 'Unflavored • 60 Servings',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD-y1K5UvEkJ746HpAQh5LYe-0FYW_Cas7LaX-Cmo8Z3wUqhcQj4n_ZBv1T9s8hyc4-ozPEZhPdFWJ-_KXyqJIl51eLh0sdCn5jGEbG8lAMXK_cfKZu1K3NXFW0S7cPYMJ_h8DjVrHFdaR9JictGsmSr8f8GXtMTkts6jvk-bcWoeanwe0rKmwFOGQ02hPDRvGW3cNGxIKBXabV-eJDFpFonOb7tv5buEnSCDvy2wWfXxcmv6LVqiZceyfgEdUN',
+        mfg: '2026-10-02',
+        exp: '2029-10-02',
+        assays: [
+          ['Creatine Monohydrate', 'HPLC', '>= 99.5%', '99.8% (5.01 g)', 'PASS'],
+          ['Lead (Pb)', 'ICP-MS', '< 0.50 ppm', '< 0.02 ppm', 'PASS'],
+          ['Dicyandiamide (DCD)', 'HPLC', '< 50 ppm', 'Not Detected', 'PASS'],
+          ['Microbial Screen', 'USP <2021>', '< 1,000 CFU/g', '< 10 CFU/g', 'PASS']
+        ]
+      },
+      'IV-2026-142': {
+        cat: 'Pre-Workout • Lot #IV-2026-142',
+        name: 'Pre-Workout Ignition',
+        flavor: 'Blood Orange • 25 Servings',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCKhK4sD5WJbNk3yFTGse-qHk8jqr01jejgd4YTSKqG5L_C5XAYUKE6uarXDJBMwToxT17_8ZS9RowA_HuZeMVJZUvmoiunMG34UyvbNgB7cz2drX58XABOMCyd0V4CyPIbpsaBO1z2ZUgettLYskPVVCkocFS6t7d2oFC0YukLUj6Lp-_2r1cvzq_LwFJrVaNW5u_Xr8bukV9W-6Hi8tWAChT0GKJZfXMJlt89BcQhEiGlKhZK4dKYWAaQylQnfWj4',
+        mfg: '2026-10-18',
+        exp: '2028-10-18',
+        assays: [
+          ['L-Citrulline', 'HPLC', '6,000 mg', '6,024 mg (100.4%)', 'PASS'],
+          ['Beta-Alanine', 'HPLC', '3,200 mg', '3,210 mg (100.3%)', 'PASS'],
+          ['Natural Caffeine', 'HPLC', '250 mg', '251 mg (100.4%)', 'PASS'],
+          ['Heavy Metals (Pb, As, Hg, Cd)', 'ICP-MS', 'USP <232>', '< 0.04 ppm', 'PASS'],
+          ['Microbial Screen', 'USP <2022>', 'Absent', 'Negative', 'PASS']
+        ]
+      },
+      'IV-2026-177': {
+        cat: 'Recovery • Lot #IV-2026-177',
+        name: 'Recovery Electrolytes',
+        flavor: 'Salted Citrus • 30 Servings',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBpjf62JrjEYc_tmFTIRfBm1OX2F_Kp6iDxOuBi30ypHgTj5PXTqg4DsKmyXRu8S_W1trMmyPF_aI3OvYv1341wJmkUIeUjDlWiz55iZpEKIXn6_A3HhF5UvDLtflWDd0UpHmNun29QAt0sabHQM8EpQKcF-2PNtxr2iFhgvPYhGmwLwBU9i93l8YL6dErf3dXcl32qLbkCQr4KDsNW3tU5Jj-00VMUA93BVZw53ifgketNSuyPj0QPPA4IP6iuLAdRVyE',
+        mfg: '2026-11-05',
+        exp: '2028-11-05',
+        assays: [
+          ['Sodium (Sea Salt)', 'ICP-OES', '1,000 mg', '1,009 mg (100.9%)', 'PASS'],
+          ['Potassium', 'ICP-OES', '400 mg', '404 mg (101.0%)', 'PASS'],
+          ['Magnesium Malate', 'ICP-OES', '120 mg', '121 mg (100.8%)', 'PASS'],
+          ['Heavy Metals', 'ICP-MS', 'USP <232>', '< 0.03 ppm', 'PASS']
+        ]
+      }
+    };
+
+    function loadBatch(code) {
+      const clean = code.trim().toUpperCase();
+      document.getElementById('portal-batch-input').value = clean;
+      const err = document.getElementById('batch-error-msg');
+      const data = BATCHES[clean];
+      if (!data) {
+        err.hidden = false;
+        return;
+      }
+      err.hidden = true;
+      document.getElementById('coa-prod-img').src = data.img;
+      document.getElementById('coa-prod-cat').textContent = data.cat;
+      document.getElementById('coa-prod-name').textContent = data.name;
+      document.getElementById('coa-prod-flavor').textContent = data.flavor;
+      document.getElementById('coa-mfg-date').textContent = data.mfg;
+      document.getElementById('coa-exp-date').textContent = data.exp;
+      document.getElementById('coa-report-title').textContent = `Report #COA-${clean}`;
+      document.getElementById('modal-coa-title').textContent = `Lot #${clean} — ${data.name}`;
+
+      document.getElementById('coa-assay-tbody').innerHTML = data.assays.map(row => `
+        <tr>
+          <td class="py-gutter-sm pr-gutter-md text-on-surface">${row[0]}</td>
+          <td class="py-gutter-sm pr-gutter-md text-on-surface-variant font-label text-label-sm">${row[1]}</td>
+          <td class="py-gutter-sm pr-gutter-md text-on-surface-variant tabular-nums">${row[2]}</td>
+          <td class="py-gutter-sm pr-gutter-md text-on-surface tabular-nums font-semibold">${row[3]}</td>
+          <td class="py-gutter-sm"><span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-secondary font-label text-label-sm">${row[4]}</span></td>
+        </tr>
+      `).join('');
+
+      const card = document.getElementById('coa-report-card');
+      card.classList.remove('scanning');
+      void card.offsetWidth;
+      card.classList.add('scanning');
+    }
+
+    function openCoaModal() {
+      document.getElementById('coa-modal').hidden = false;
+    }
+
+    document.getElementById('coa-modal-close').addEventListener('click', () => {
+      document.getElementById('coa-modal').hidden = true;
+    });
+
+    document.getElementById('portal-batch-form').addEventListener('submit', e => {
+      e.preventDefault();
+      loadBatch(document.getElementById('portal-batch-input').value);
+    });
+
+    loadBatch('IV-2026-084');
+  </script>
+
+
+</body></html>

@@ -1,0 +1,367 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0A0A0B;
+  --color-charcoal: #121214;
+  --color-graphite: #18181B;
+  --color-graphite-high: #222226;
+  --color-bone: #F4F1EA;
+  --color-steel: #A8ADB5;
+  --color-steel-dim: #7A7F87;
+  --color-ember: #FF5A1F;
+  --color-ember-bright: #FF7643;
+  --color-lime: #D4FF3A;
+  --color-hairline: #2C2C32;
+  --color-danger: #FF5449;
+
+  --font-display: "Anton", system-ui, sans-serif;
+  --font-editorial: "Cormorant Garamond", "Instrument Serif", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0A0A0B;
+    color: #F4F1EA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #0A0A0B;
+    color: #F4F1EA;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #FF5A1F;
+    color: #0A0A0B;
+  }
+}
+
+/* Subtle film grain overlay */
+.film-grain {
+  background-image: radial-gradient(rgba(244, 241, 234, 0.09) 1px, transparent 0);
+  background-size: 3px 3px;
+  opacity: 0.045;
+  pointer-events: none;
+}
+
+.vignette-overlay {
+  background: radial-gradient(circle at 50% 45%, transparent 38%, rgba(10, 10, 11, 0.88) 100%);
+  pointer-events: none;
+}
+
+.teal-orange-grade {
+  filter: contrast(1.09) saturate(1.07);
+}
+
+.coa-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 234, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.coa-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 234, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Kinetic marquee ticker */
+@keyframes ironveilMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: ironveilMarquee 28s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Metallic button light sweep */
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-24deg);
+  }
+}
+
+.btn-metallic {
+  position: relative;
+  overflow: hidden;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.btn-metallic::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: translateX(-140%) skewX(-24deg);
+  pointer-events: none;
+}
+
+.btn-metallic:hover::before {
+  animation: sheenSweep 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.btn-metallic:active {
+  transform: translateY(2px) scale(0.985);
+}
+
+/* Laser scan sweep for Batch Verification Portal */
+@keyframes scanSweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(460px);
+    opacity: 0;
+  }
+}
+
+.scan-beam {
+  animation: scanSweep 1.35s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* 3D hotspot sonar ring */
+@keyframes hotspotPing {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+.hotspot-ring {
+  animation: hotspotPing 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Subtle horizontal speed lines for hero & transition accents */
+@keyframes speedStreak {
+  0% {
+    transform: translateX(-100%) scaleX(0.6);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateX(180%) scaleX(1.2);
+    opacity: 0;
+  }
+}
+
+.speed-line {
+  animation: speedStreak 4.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* 3D card flip for Inner Circle */
+.flip-scene {
+  perspective: 1200px;
+}
+
+.flip-card-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+/* Kinetic metallic gradient text */
+.text-chrome {
+  background: linear-gradient(180deg, #FFFFFF 0%, #E1E4E9 45%, #7A7F87 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Travelling energy pulse along chapter rails */
+@keyframes railPulse {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(400%);
+    opacity: 0;
+  }
+}
+
+.rail-pulse {
+  animation: railPulse 4.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* SVG architectural line draw */
+@keyframes strokeDraw {
+  from {
+    stroke-dashoffset: 260;
+    opacity: 0.2;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 0.85;
+  }
+}
+
+.svg-draw {
+  stroke-dasharray: 260;
+  animation: strokeDraw 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Slow orbital reticle spin */
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.slow-spin {
+  animation: slowSpin 38s linear infinite;
+}
+
+/* Atmospheric portal transition sweep */
+@keyframes portalSweep {
+  0% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  40% {
+    transform: scaleX(1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+.portal-sweep {
+  transform-origin: left center;
+  animation: portalSweep 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtle metallic layered bevel on primary CTA */
+.btn-3d-shell {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.35),
+    0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.btn-3d-primary {
+  background: linear-gradient(180deg, #FF703B 0%, #FF5A1F 55%, #D9410E 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 -2px 0 rgba(90, 20, 0, 0.45),
+    0 8px 28px rgba(255, 90, 31, 0.34);
+}
+
+.btn-3d-primary:hover {
+  background: linear-gradient(180deg, #FF8354 0%, #FF642B 55%, #E04814 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -2px 0 rgba(90, 20, 0, 0.4),
+    0 14px 38px rgba(255, 90, 31, 0.5);
+}
+
+.btn-3d-secondary {
+  background: linear-gradient(180deg, #25252B 0%, #17171B 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.5),
+    0 8px 24px rgba(0, 0, 0, 0.38);
+}
+
+/* Scrollbar refinement */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2C2C32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5A1F;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee-track,
+  .rail-pulse,
+  .slow-spin,
+  .speed-line,
+  .scan-beam {
+    animation: none;
+  }
+}
